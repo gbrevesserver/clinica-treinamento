@@ -471,6 +471,18 @@ main{max-width:1150px;margin:24px auto;padding:0 18px}.panel{background:#fff;bor
  nav:not(.nav-return-only){grid-template-columns:repeat(2,minmax(0,1fr))}
  nav button{overflow-wrap:anywhere;padding:9px 8px}.home-search{margin:12px auto}}
 }
+
+@media screen{
+ .entry-manuals{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;width:100%;max-width:400px;margin:20px auto 0}
+ .entry-manuals a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 13px;min-height:44px;color:#235342;background:#ffffffd9;text-decoration:none;font-size:13px;font-weight:650;border:1px solid #a8c4b1;border-radius:11px;transition:background .18s,color .18s,border-color .18s;line-height:1.3;flex:1 1 170px}
+ .entry-manuals a:hover,.entry-manuals a:focus-visible{background:#285c49;color:white;border-color:#285c49}
+ .entry-manuals a:focus-visible{outline:3px solid #315f4d;outline-offset:3px}
+ .entry-manuals a small{font-size:10px;border:1px solid currentColor;border-radius:4px;padding:2px 4px;font-weight:700;line-height:1}
+ #entryScreen .entry-credit{margin-top:18px}
+ @media(max-width:420px){.entry-manuals{gap:8px;max-width:290px;margin-top:16px}.entry-manuals a{flex:1 1 100%}}
+ @media(prefers-reduced-motion:reduce){.entry-manuals a{transition:none}}
+}
+
 </style></head><body class="login-mode">
 <section id="entryScreen" aria-label="Tela de entrada">
  <div class="entry-network"><span class="network-mark" role="status" aria-live="polite"></span></div>
@@ -485,6 +497,10 @@ main{max-width:1150px;margin:24px auto;padding:0 18px}.panel{background:#fff;bor
    <div class="actions"><button type="submit" id="cloudSubmit">Entrar</button></div><p class="compact-help">Use a senha de acesso ao treinamento fornecida pelo responsável.</p>
   </form><p id="loginStatus" role="status" aria-live="polite"></p>
  </section>
+ <div class="entry-manuals" role="group" aria-label="Manuais de treinamento em PDF">
+  <a href="Manual_Usuario_Clinica_Treinamento.pdf" download="Manual_Usuario_Clinica_Treinamento.pdf"><small aria-hidden="true">PDF</small>Manual para celular</a>
+  <a href="Manual_Usuario_Clinica_Treinamento_Computador.pdf" download="Manual_Usuario_Clinica_Treinamento_Computador.pdf"><small aria-hidden="true">PDF</small>Manual para computador</a>
+ </div>
  <div class="entry-credit">C L Í N I C A<small>Made by gbreves</small><span class="test-label">AMBIENTE DE TREINAMENTO · SOMENTE DADOS FICTÍCIOS</span></div>
 </section>
 <header class="brand"><img id="brandLogo" alt="Logo gbreves Treinamento"><div><h1>gbreves Clínica</h1><small>AMBIENTE DE TREINAMENTO</small><p>Pratique com dados fictícios.</p></div><div id="cloudActions" class="cloud-compact" hidden><span class="network-mark" role="status" aria-live="polite"></span><span id="cloudStatus" role="status" aria-live="polite"></span><button id="cloudRefresh" type="button">Atualizar</button><button id="cloudLogout" type="button">Sair</button></div></header>
